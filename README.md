@@ -5,7 +5,7 @@
 <h4>Conceive, architect, and build exceptional digital interfaces with zero AI slop</h4>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.9+](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
+[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
 [![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Zero-green.svg)](scripts/audit_ui_slop.py)
 [![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
