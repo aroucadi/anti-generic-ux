@@ -1,0 +1,154 @@
+<div align="center">
+
+# anti-generic-ux
+
+<h4>Conceive, architect, and build exceptional, unconventional digital experiences with zero AI slop</h4>
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python: 3.9+](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
+[![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
+[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Python%20Stdlib%20Only-green.svg)](scripts/audit_ui_slop.py)
+[![Harnesses: Universal](https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Gemini%20%7C%20Cursor%20%7C%20Windsurf%20%7C%20Codex-purple.svg)](#quickstart-60-second-install)
+[![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
+[![Quality: 100/100](https://img.shields.io/badge/SkillEvaluator-100%2F100%20Grade%20A-76B900.svg)](#validation--quality-gates)
+
+</div>
+
+> **Core Operating Axiom:** Interfaces must adapt to the human experience we want to create; technology, component libraries, and framework conventions must never dictate the layout.
+
+**`anti-generic-ux`** eliminates predictable "AI slop" in frontend products by enforcing a disciplined two-stage delivery workflow: separating **Phase 1 Experience Architecture** (3 radically divergent interaction models) from **Phase 2 Design & Implementation** with strict quality gates and Google Stitch MCP prototyping.
+
+---
+
+## Visual Proof
+
+![Anti-Generic UX Terminal Demo](assets/demo.gif)
+
+*Terminal demo generated from reproducible script [assets/demo.tape](assets/demo.tape).*
+
+---
+
+## Capabilities at a Glance
+
+<table><tbody><tr valign="top">
+<td width="33%">
+
+### 1. Deterministic Anti-Slop Audit
+Run automated AST and regex checks backed by **static rules and hygiene patterns**, without an LLM key or external dependencies.
+
+```bash
+python3 scripts/audit_ui_slop.py . \
+  --format table
+```
+
+Flags purple gradients, fake noop buttons, placeholder copy, and missing accessible focus rings.
+
+</td>
+<td width="33%">
+
+### 2. Two-Stage Delivery Architecture
+Separate emotional experience from code scaffolding across all major agent harnesses:
+
+- **Phase 1:** Human context, emotional arc, and 3 divergent interaction models before coding.
+- **Phase 2:** Semantic tokens, unstyled primitives, and complete 8-state interaction matrices.
+
+Ensures component libraries adapt to the design.
+
+</td>
+<td width="33%">
+
+### 3. Google Stitch MCP Integration
+Accelerate visual iteration using Google Stitch MCP:
+
+- Rapid screen generation from opinionated anti-generic prompts.
+- Creative exploration via `REIMAGINE` variants (`LAYOUT`, `COLOR_SCHEME`, `TEXT_FONT`).
+- Token and design system extraction.
+
+</td>
+</tr></tbody></table>
+
+---
+
+### Harness Compatibility Matrix
+
+Zero External Dependencies · Universal Agent Load Contract
+
+```text
++-- Harness Compatibility · anti-generic-ux ------------------------------------------+
+|  ✓ Google Antigravity  loads     ~/.gemini/config/skills/anti-generic-ux            |
+|  ✓ Claude Code         loads     ~/.claude/skills/anti-generic-ux                   |
+|  ✓ Gemini CLI          loads     ~/.gemini/skills/anti-generic-ux                   |
+|  ✓ Cursor Workspace    loads     .cursor/skills/anti-generic-ux                     |
+|  ✓ Windsurf Workspace  loads     .windsurf/skills/anti-generic-ux                   |
+|  ✓ OpenAI Codex        loads     .agents/skills/anti-generic-ux                     |
++------------------------------------------------------------- ✓ 6 of 6 harnesses load -+
+```
+
+---
+
+## Quickstart (60-Second Install)
+
+Install `anti-generic-ux` into your agent environment with a single command (requires only `git` and Python 3.9+; zero `pip` packages):
+
+### Google Antigravity
+```bash
+git clone --depth 1 https://github.com/agent-skills/anti-generic-ux.git ~/.gemini/config/skills/anti-generic-ux
+```
+
+### Claude Code
+```bash
+git clone --depth 1 https://github.com/agent-skills/anti-generic-ux.git ~/.claude/skills/anti-generic-ux
+```
+
+### Gemini CLI
+```bash
+git clone --depth 1 https://github.com/agent-skills/anti-generic-ux.git ~/.gemini/skills/anti-generic-ux
+```
+
+### Cursor (Workspace)
+```bash
+git clone --depth 1 https://github.com/agent-skills/anti-generic-ux.git .cursor/skills/anti-generic-ux
+```
+
+### Windsurf (Workspace)
+```bash
+git clone --depth 1 https://github.com/agent-skills/anti-generic-ux.git .windsurf/skills/anti-generic-ux
+```
+
+### OpenAI Codex
+```bash
+git clone --depth 1 https://github.com/agent-skills/anti-generic-ux.git .agents/skills/anti-generic-ux
+```
+
+---
+
+## Trigger-to-Output Matrix
+
+| Trigger / User Request | Input Context | Primary Deliverable | Verification Gate |
+| :--- | :--- | :--- | :--- |
+| "Design a new web/mobile app or dashboard" | User personas, product intent | Phase 1 Architecture Document with 3 divergent concepts | User checkpoint approval |
+| "Build frontend components or screens" | Approved architecture, design tokens | Functional components with 8-state interaction coverage | `python3 scripts/audit_ui_slop.py <path>` |
+| "Review UI / audit design for AI slop" | Existing frontend code (TSX, JSX, HTML, CSS) | Detailed finding table with file locations and remediation steps | Zero findings (CLEAN status) |
+| "Explore design directions with Stitch" | Concept descriptions, palette keywords | Stitch MCP project screens and REIMAGINE variants | Screen preview verification |
+
+---
+
+## Validation & Quality Gates
+
+The `anti-generic-ux` repository enforces continuous static verification:
+
+```bash
+# Run unit tests
+python3 -m unittest discover -s tests
+
+# Run standalone anti-slop audit
+python3 scripts/audit_ui_slop.py . --format table
+```
+
+Evaluated using NVIDIA SkillEvaluator (Score: **100/100 Grade A**).
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

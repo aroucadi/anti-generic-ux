@@ -1,0 +1,28 @@
+name: Feature Request
+description: Suggest an enhancement, new UI slop check pattern, or harness integration
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Please describe the feature or audit rule you would like to see in `anti-generic-ux`.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Friction Point
+      description: What UI/UX anti-pattern or agent failure mode does this feature address?
+      placeholder: "When generating components for framework X, coding agents default to..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Solution
+      description: Describe your proposed check rule, AST pattern, or workflow improvement.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any other workarounds or alternative designs you have considered?
