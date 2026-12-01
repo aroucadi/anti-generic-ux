@@ -149,6 +149,12 @@ Evaluated using NVIDIA SkillEvaluator (Score: **100/100 Grade A**).
 
 ---
 
-## License
+## 🤝 Community & Governance
 
-This project is licensed under the [MIT License](LICENSE).
+We are committed to maintaining a welcoming, inclusive, and transparent open-source community:
+
+- **[Contributing Guidelines](CONTRIBUTING.md):** The 5 Pillars of the Open Agent Skills Standard, zero-dependency rules, and PR checklist.
+- **[Code of Conduct](CODE_OF_CONDUCT.md):** Contributor Covenant 2.1 standards and enforcement responsibilities.
+- **[Security Policy](SECURITY.md):** Responsible vulnerability reporting, response SLAs, and threat model.
+- **[Support & Help](SUPPORT.md):** Where to get help, report bugs, or request new harness integrations.
+- **[License](LICENSE):** Permissive MIT License for open community adoption.
