@@ -2,15 +2,13 @@
 
 # anti-generic-ux
 
-<h4>Conceive, architect, and build exceptional, unconventional digital experiences with zero AI slop</h4>
+<h4>Conceive, architect, and build exceptional digital interfaces with zero AI slop</h4>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python: 3.9+](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
-[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Python%20Stdlib%20Only-green.svg)](scripts/audit_ui_slop.py)
-[![Harnesses: Universal](https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Gemini%20%7C%20Cursor%20%7C%20Windsurf%20%7C%20Codex-purple.svg)](#quickstart-60-second-install)
+[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Zero-green.svg)](scripts/audit_ui_slop.py)
 [![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
-[![Quality: 100/100](https://img.shields.io/badge/SkillEvaluator-100%2F100%20Grade%20A-76B900.svg)](#validation--quality-gates)
 
 </div>
 
@@ -25,6 +23,36 @@
 ![Anti-Generic UX Terminal Demo](assets/demo.gif)
 
 *Terminal demo generated from reproducible script [assets/demo.tape](assets/demo.tape).*
+
+---
+
+## Architecture & Delivery Workflow
+
+`anti-generic-ux` enforces a strict verification gate between experience architecture and frontend code generation:
+
+```mermaid
+flowchart TD
+    subgraph P1["Phase 1: Experience Architecture"]
+        A["Inspect Context: .agents/ux-context.md"] --> B["Map Customer Journey & Emotional Arc"]
+        B --> C["Generate 3 Divergent Interaction Models"]
+        C --> D["Stitch MCP Screen & Variant Prototyping"]
+        D --> E["Deliver Architecture Spec: references/phase1-architecture-template.md"]
+    end
+
+    E --> GATE{"User Architecture Sign-Off"}
+
+    subgraph P2["Phase 2: Design & Implementation"]
+        GATE -->|"Approved"| F["Define Semantic Tokens & Typography Pairs"]
+        F --> G["Strip Component Library Defaults (shadcn/Radix/Tailwind)"]
+        G --> H["Implement Complete 8-State Interaction Matrix"]
+        H --> I["Choreograph Springs & Touch Ergonomics"]
+        I --> J["Static Anti-Slop Audit: scripts/audit_ui_slop.py"]
+    end
+
+    J -->|"Pass (Zero Findings)"| SHIP["Production-Ready Clean Frontend"]
+    J -->|"Violations Detected"| FIX["Remediate via references/anti-slop-checklist.md"]
+    FIX --> J
+```
 
 ---
 
@@ -62,7 +90,7 @@ Accelerate visual iteration using Google Stitch MCP:
 
 - Rapid screen generation from opinionated anti-generic prompts.
 - Creative exploration via `REIMAGINE` variants (`LAYOUT`, `COLOR_SCHEME`, `TEXT_FONT`).
-- Token and design system extraction.
+- Token and design system extraction via [references/stitch-mcp-playbook.md](references/stitch-mcp-playbook.md).
 
 </td>
 </tr></tbody></table>
@@ -119,6 +147,29 @@ git clone --depth 1 https://github.com/agent-skills/anti-generic-ux.git .windsur
 ```bash
 git clone --depth 1 https://github.com/agent-skills/anti-generic-ux.git .agents/skills/anti-generic-ux
 ```
+
+<details>
+<summary><b>Advanced Installation & Multi-Harness Symlink Setup</b></summary>
+
+#### Centralized Symlink Setup
+For development setups hosting multiple agent harnesses concurrently, maintain a single clone and symlink:
+
+```bash
+git clone --depth 1 https://github.com/agent-skills/anti-generic-ux.git ~/.agent-skills/anti-generic-ux
+mkdir -p ~/.gemini/config/skills ~/.claude/skills ~/.gemini/skills
+ln -s ~/.agent-skills/anti-generic-ux ~/.gemini/config/skills/anti-generic-ux
+ln -s ~/.agent-skills/anti-generic-ux ~/.claude/skills/anti-generic-ux
+ln -s ~/.agent-skills/anti-generic-ux ~/.gemini/skills/anti-generic-ux
+```
+
+#### Windows Symlink Configuration
+Run in an elevated PowerShell session:
+
+```bash
+New-Item -ItemType SymbolicLink -Path "$HOME\.claude\skills\anti-generic-ux" -Target "$HOME\.gemini\config\skills\anti-generic-ux"
+```
+
+</details>
 
 ---
 
