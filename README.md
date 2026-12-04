@@ -1,16 +1,27 @@
-<div align="center">
+![anti-generic_ux banner](assets/banner-v2.svg)
 
-# anti-generic-ux
+# anti-generic_ux
 
-<h4>Conceive, architect, and build exceptional digital interfaces with zero AI slop</h4>
+> The Anti-Generic UI/UX Manifesto: Conceive, architect, and build exceptional digital experiences with zero AI slop. · **0 GENERIC SLOP** · 3 DIVERGENT ARCS · **100% BESPOKE CRAFT** · ZERO AI SLOP · 3 DIVERGENT CONCEPTS.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
-[![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
-[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Zero-green.svg)](scripts/audit_ui_slop.py)
-[![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
+Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
 
-</div>
+<p align="center">
+  <a href="https://github.com/aroucadi/anti-generic-ux/actions">
+    <img src="https://img.shields.io/badge/CI-Passing-84cc16?style=flat-square" alt="CI" />
+  </a>
+  <a href="https://github.com/aroucadi/anti-generic-ux/releases">
+    <img src="https://img.shields.io/badge/Release-v1.2.0-ffffff?style=flat-square" alt="Release" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-f6b44b?style=flat-square" alt="License" />
+  </a>
+  <a href="https://github.com/aroucadi/anti-generic-ux">
+    <img src="https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Codex-brightgreen?style=flat-square" alt="Harnesses" />
+  </a>
+</p>
+
+---
 
 > **Core Operating Axiom:** Interfaces must adapt to the human experience we want to create; technology, component libraries, and framework conventions must never dictate the layout.
 
@@ -114,7 +125,15 @@ Zero External Dependencies · Universal Agent Load Contract
 
 ---
 
-## Quickstart (60-Second Install)
+## Quickstart
+### 30-Second Runnable Usage Example
+
+```bash
+# Review frontend components for anti-generic UI/UX guidelines
+python3 audit_ux_craft.py src/components/
+```
+
+ (60-Second Install)
 
 Install `anti-generic-ux` into your agent environment with a single command (requires only `git` and Python 3.9+; zero `pip` packages):
 
